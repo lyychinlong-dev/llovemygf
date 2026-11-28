@@ -1,0 +1,325 @@
+/* កំណត់រចនាបទមូលដ្ឋាន និងពណ៌ */
+:root {
+  --bg-gradient: linear-gradient(135deg, #fff1f5 0%, #ffe4ec 50%, #fff8f3 100%);
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --primary: #e11d48;
+  --primary-hover: #be123c;
+  --secondary: #fb7185;
+  --text-main: #2d1b22;
+  --text-muted: #6b4c57;
+  --border-soft: #fecdd3;
+  --shadow: 0 12px 30px rgba(225, 29, 72, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Kantumruy Pro', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.7;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ប្រអប់កណ្តាល */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ១. ផ្នែកក្បាល (Hero) */
+.hero {
+  text-align: center;
+  background: var(--card-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: 24px;
+  padding: 40px 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 32px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffe4e6;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0 auto 24px;
+  font-size: 1.05rem;
+}
+
+/* ប៊ូតុងចាក់ភ្លេង */
+.audio-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(225, 29, 72, 0.28);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+.audio-status {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* រលកសំឡេង (Equalizer) */
+.equalizer {
+  display: none;
+  align-items: flex-end;
+  gap: 4px;
+  height: 18px;
+}
+
+.equalizer.active {
+  display: flex;
+}
+
+.equalizer span {
+  width: 4px;
+  background: var(--primary);
+  border-radius: 4px;
+  animation: bounce 0.8s infinite ease-in-out;
+}
+
+.equalizer span:nth-child(2) { animation-delay: 0.15s; }
+.equalizer span:nth-child(3) { animation-delay: 0.3s; }
+.equalizer span:nth-child(4) { animation-delay: 0.45s; }
+
+@keyframes bounce {
+  0%, 100% { height: 5px; }
+  50% { height: 18px; }
+}
+
+/* ២. ផ្នែករូបភាព */
+.gallery-section,
+.message-section {
+  margin-bottom: 32px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.55rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.section-desc {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.photo-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+  cursor: pointer;
+}
+
+.photo-card:hover {
+  transform: translateY(-4px);
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card figcaption {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+/* ៣. ផ្នែកសារស្នេហា */
+.message-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.quote {
+  font-size: 1.15rem;
+  color: var(--text-main);
+  max-width: 640px;
+  margin: 0 auto 22px;
+  font-weight: 500;
+}
+
+.btn-secondary {
+  background: #fff1f2;
+  color: var(--primary);
+  border: 2px solid var(--border-soft);
+  border-radius: 999px;
+  padding: 11px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: #ffe4e6;
+  border-color: var(--secondary);
+}
+
+.secret-note {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: #fff1f2;
+  border-radius: 16px;
+  border: 1px dashed var(--secondary);
+  color: var(--primary-hover);
+  font-weight: 600;
+  animation: fadeIn 0.4s ease;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* បាតទំព័រ */
+.footer {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 16px;
+}
+
+/* Lightbox ពង្រីករូបភាព */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(25, 10, 15, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.lightbox img {
+  max-width: min(92vw, 760px);
+  max-height: 75vh;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.lightbox p {
+  color: #ffffff;
+  margin-top: 14px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* បេះដូងអណ្តែត */
+#hearts-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -30px;
+  font-size: 1.3rem;
+  opacity: 0.75;
+  animation: floatUp 4.5s linear forwards;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(0.8); opacity: 0.8; }
+  100% { transform: translateY(-105vh) scale(1.25); opacity: 0; }
+}

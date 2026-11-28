@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>សម្រាប់អាម៉ាប់សំណព្វចិត្តបង ❤️</title>
+  <!-- Google Fonts សម្រាប់អក្សរខ្មែរ និងអង់គ្លេសស្អាត -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <!-- ភ្ជាប់ឯកសារ CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ផ្នែកបេះដូងអណ្តែតខាងក្រោយ -->
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- ១. ផ្នែកក្បាល (Hero Section) និងប៊ូតុងចាក់សំឡេង -->
+    <header class="hero">
+      <div class="badge">✨ ជូនចំពោះមនុស្សពិសេសរបស់បង ✨</div>
+      <h1>អូនសម្លាញ់ ❤️</h1>
+      <p class="subtitle">បងបានបង្កើតវាឡើងដោយក្តីស្រឡាញ់ ដើម្បីទុកជាអនុស្សាវរីយ៍សម្រាប់យើងទាំងពីរ</p>
+
+      <!-- ប៊ូតុងចាក់ភ្លេង -->
+      <div class="audio-box">
+        <button id="play-btn" class="btn-primary" type="button">
+          <span id="play-icon">🎵</span>
+          <span id="play-text">ចាក់ភ្លេងផងប្រយ័ត្នបងខឹង 😡</span>
+        </button>
+        <div id="equalizer" class="equalizer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p id="audio-status" class="audio-status">ចុចប៊ូតុងដើម្បីស្តាប់ភ្លេង</p>
+      </div>
+
+      <!-- ប្រសិនបើអ្នកមានឯកសារ music.mp3 អាចដាក់ក្នុងថតដូចគ្នា -->
+      <audio id="bg-music" src="music.mp3" loop preload="none"></audio>
+    </header>
+
+    <!-- ២. ផ្នែកបង្ហាញរូបភាព (Image Gallery Section) -->
+    <section class="gallery-section">
+      <h2>📸 អនុស្សាវរីយ៍របស់យើង</h2>
+      <p class="section-desc">ចុចលើរូបភាពណាមួយ ដើម្បីមើលឱ្យកាន់តែច្បាស់</p>
+
+      <div class="gallery-grid">
+        <figure class="photo-card">
+          <img src="images/1.jpg" alt="កាហ្វេពេលល្ងាច និងផ្កាកុលាបពណ៌ផ្កាឈូក" class="gallery-img">
+          <figcaption>ដើរសន្តិភាពជួបអូនដំបូង😆</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/2.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>First dad ជាមួយសង្សារបង🥹</figcaption>
+        </figure>
+      
+        <figure class="photo-card">
+          <img src="images/3.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>Photo Booth ជាមួយក្មេងឈ្លើយ😏</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/4.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>ជូនអូនទៅ Event សាលាបងចាំនៅ Emart😭</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/5.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>អរគុណអូនបង្រៀនបងចេះញុំាមីចិន🥲</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/6.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>អូនទៅគាំទ្របងប្រឡង🫰</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/7.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>សង្សារបងឈឺហើយ ឲ្យបងឈឺជំនួសមោះ☹️</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/8.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>អរគុណអូន suprise birthday បង❤️</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/9.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>ឥឡូវកំពុងទារ bunny🥲</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/10.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>បានទៅវត្តជាមួយអាច្រម៉ក់បង❤️</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/11.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>ទៅញុំា buffet ខាតលុយ😭</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/12.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>អាណិតអូនណាស់ជិះឡាន 4h អត់បានញុំាមួយម៉ាត់ សូម្បីទឹកក៏អត់😭</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/13.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>សង្សារបងស្អាតណាស់😝</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/14.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>ឲ្យ Gift ទៀតហើយគាត់☹️🫰</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img src="images/15.jpg" alt="ពិធីជួបជុំក្រោមភ្លើងពណ៌ពេលយប់" class="gallery-img">
+          <figcaption>Photobooth ម្តងទៀត cute កប់✨</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ៣. ផ្នែកសារស្នេហា (Love Message Section) -->
+    <section class="message-section">
+      <h2>💌 សារស្នេហ៍ជូនអូន</h2>
+      <div class="message-card">
+        <p class="quote">
+          បងសង្ឃឹមថាស្នេហារបស់យើងនឹងស្ថិតស្ថេរយូរអង្វែង។ បងចង់ឱ្យពួកយើងចាស់ទៅជាមួយគ្នា។ បងចង់ឱ្យពួកយើងតស៊ូគ្រប់ឧបសគ្គជាមួយគ្នា។ បងចង់ឃើញពួកយើងជោគជ័យក្នុងជីវិតជាមួយគ្នា ហើយមានអនាគតល្អជាមួយគ្នា មិនថាយើងត្រូវជួបរឿងលំបាក ឬសប្បាយយ៉ាងណាក៏ដោយ។ សូមអូនចាំថា បងនឹងស្មោះត្រង់ចំពោះអូនជារៀងរហូត ម្ចាស់ស្នេហ៍របស់បង។
+        </p>
+
+        <button id="reveal-btn" class="btn-secondary" type="button">
+          💝 បើកសំបុត្រសម្ងាត់
+        </button>
+
+        <div id="secret-note" class="secret-note hidden">
+          <p>5 ឆ្នាំទៀតបងចូលដណ្តឹង😝😆</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>បង្កើតដោយក្តីស្រឡាញ់ ❤️ | ឆ្នាំ ២០២៦</p>
+    </footer>
+  </main>
+
+  <!-- Modal សម្រាប់ពង្រីករូបភាពពេលចុច -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="មើលរូបភាពធំ">
+    <button id="close-lightbox" class="close-btn" type="button" aria-label="បិទ">✕</button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <!-- ភ្ជាប់ឯកសារ JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
